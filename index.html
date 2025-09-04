@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3/build/global/luxon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="shortcut icon" href="coracao.ico" type="image/x-icon">
+
+    <script src="iteracao.js"></script>
+    <title>Para Sarah</title>
+
+
+    <style>
+
+
+        @keyframes brilho {
+            10%{
+                text-shadow: 3px 3px 20px rgb(234, 36, 69), -3px 3px 20px  rgb(234, 36, 69), 3px 3px 15px rgb(234, 36, 69);
+                color:#ff007f;
+
+            }
+            90%,100%{
+                text-shadow: none;
+                color: #383636;
+
+            }
+            
+       
+        
+        }
+
+
+        @keyframes destaque_foto {
+            10%{
+                box-shadow: 3px 3px 30px rgb(234, 36, 69), -3px 3px 30px  rgb(234, 36, 69), 3px 3px 30px rgb(234, 36, 69);
+                border-color:#ff007f;
+
+            }
+            90%,100%{
+                border-color:#383636;
+                box-shadow: none;
+
+            }
+            
+        }
+
+
+        body{
+            padding-bottom: 300px;
+            background-color: black;
+            overflow-x: hidden;
+        }
+
+        #msg{
+            margin: auto;
+            margin-top: 10px;
+            width: 100vw;
+            text-align: center;
+        }
+
+        .espaco{
+            opacity: 0;
+        }
+
+        #msg>span{
+            font-size: 6em;
+            color: aliceblue;
+             font-family: "Story Script", sans-serif;
+             font-weight: bold;
+             font-style: normal;
+             color: rgb(56, 54, 54);
+             animation-name: brilho;
+             animation-duration: 4.5s;
+             animation-iteration-count: infinite;
+             
+             
+        }
+
+        span:nth-of-type(2){
+            animation-delay: .25s;
+
+        }
+         span:nth-of-type(3){
+            animation-delay: .5s;
+
+        }
+         span:nth-of-type(4){
+            animation-delay: .75s;
+
+        }
+         span:nth-of-type(5){
+            animation-delay: 1s;
+
+        }
+        
+         span:nth-of-type(7){
+            animation-delay: 1.25s;
+
+        }
+         span:nth-of-type(8){
+            animation-delay: 1.5s;
+
+        }
+         span:nth-of-type(9){
+            animation-delay: 1.75s;
+
+        }
+         span:nth-of-type(10){
+            animation-delay: 2s;
+
+        }
+         span:nth-of-type(11){
+            animation-delay: 2.25s;
+
+        }
+         span:nth-of-type(12){
+            animation-delay: 2.5s;
+
+        }
+         span:nth-of-type(13){
+            animation-delay: 2.75s;
+
+        }
+         span:nth-of-type(14){
+            animation-delay: 3s;
+
+        }
+         span:nth-of-type(15){
+            animation-delay: 3.25s;
+
+        }
+         span:nth-of-type(16){
+            animation-delay: 3.5s;
+
+        }
+        span:nth-of-type(17){
+            animation-delay: 3.75s;
+
+        }
+
+        #slides{
+            
+            
+            width: 90vw;
+            text-align: center;
+            min-height: 600px;
+            margin: auto;
+            margin-top: 25px;
+            border-radius: 5px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+
+        }
+
+        #slides>div{
+            flex:  0 0 30%;
+            height: 350px;
+            background-color: rgb(123, 11, 11);
+            border-radius: 10px;
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: scroll;
+            background-size: cover;
+            animation: destaque_foto 2s ease-in-out infinite;
+            border: 5px solid;
+            gap: 20px;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: scroll;
+            
+        }
+
+        #titulo_juntos{
+            font-size: 5em;
+            text-align: center;
+            font-family: "Story Script", sans-serif;
+            color: #dc1c7c;
+            letter-spacing: 2px;
+        }
+
+        #tempo_juntos{
+            width: 50%;
+            min-height: 200px;
+            
+            margin: auto;
+            display: flex;
+            flex-flow: column nowrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            
+
+
+
+        }
+
+        #tempo_juntos>section{
+            
+            width: 300px;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-flow: row nowrap;
+           
+            gap: 10px;
+
+            
+        }
+
+        #tempo_juntos>section>div{
+            background-color: #ff007f;
+            flex: 0 0 60px;
+            height: 60px;
+            text-align: center;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5em;
+            font-family: "Roboto", sans-serif;
+            font-weight: bolder;
+            font-style: normal;
+
+        }
+
+        .descricao{
+            
+            width: 300px;
+            display: flex;
+            justify-content: space-around;
+            box-shadow: 3px 3px 30px rgb(234, 36, 69), -3px 3px 30px  rgb(234, 36, 69), 3px 3px 30px rgb(234, 36, 69);
+            gap: 50px;
+            align-items: center;
+            flex-flow: row nowrap;
+            font-size: 1.5em;
+            color: white;
+            font-weight: bolder;
+            font-family: "Story Script", sans-serif;
+            letter-spacing: 2px;
+            border-radius: 10px;
+            padding: 5px;
+            
+        }
+
+        .foto1{
+            background-image: url("img7.jpeg");
+            
+        }
+        .foto2{
+            background-image: url("img2.jpeg");
+        }
+        .foto3{
+            background-image: url("img1.jpeg");
+            
+        }
+        .foto4{
+            background-image: url("img4.jpeg");
+        }
+        .foto5{
+            background-image: url("img5.jpeg");
+        }
+        .foto6{
+            background-image: url("img6.jpeg");
+        }
+
+        #anima{
+            
+            width: 250px;
+            flex:  0 0 200px;
+            background-image: url("urso_fofo.gif");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        @media (max-width: 1360px) {
+
+            #titulo_juntos{
+                font-size: 7em;
+            }
+            #tempo_juntos{
+            width: 100%;
+            
+            
+
+
+
+        }
+
+        #tempo_juntos>section{
+            width: 70%;
+        }
+        #tempo_juntos>section>div{
+            flex: 0 0 30%;
+            height: 100px;
+            font-size: 2.5em;
+        }
+
+        .descricao{
+                width:70%;
+                
+                
+            }
+
+        }
+        
+
+        @media (max-width: 730px) {
+            #msg>span{
+                font-size: 4em;
+                
+            }
+
+            #slides>div{
+                flex: 0 0 100%;
+            }
+
+            #slides{
+                justify-content: center;
+            }
+            
+
+           
+            
+        }
+
+        @media (max-width: 520px) {
+           
+            #titulo_juntos{
+                font-size: 4em;
+            }
+            #msg>span {
+            font-size: 3em;
+            
+        }
+
+            
+        }
+
+        @media (max-width: 440px) {
+           
+            #titulo_juntos{
+                font-size: 2em;
+                margin-bottom: 50px;
+            }
+            #msg>span {
+                font-size: 2em;
+
+            
+        }
+    }
+    
+
+
+        
+    </style>
+</head>
+
+<body>
+
+    <section id="msg">
+
+        <span>F</span>
+        <span>e</span>
+        <span>l</span>
+        <span>i</span>
+        <span>z</span>
+        <span class="espaco">-</span>
+        <span>A</span>
+        <span>n</span>
+        <span>i</span>
+        <span>v</span>
+        <span>e</span>
+        <span>r</span>
+        <span>s</span>
+        <span>á</span>
+        <span>r</span>
+        <span>i</span>
+        <span>o</span>
+
+    </section>
+
+
+    <section id="slides">
+        <div class="foto1"></div>
+        <div class="foto2"></div>
+        <div class="foto3"></div>
+        <div class="foto4"></div>
+        <div class="foto5"></div>
+        <div class="foto6"></div>
+
+
+    </section>
+
+
+    <h1 id="titulo_juntos">Tempo juntos</h1>
+
+
+    <section id="tempo_juntos">
+
+        <section id="p1">
+
+            <div id="anos">00</div>
+            <div id="meses">00</div>
+            <div id="dias">00</div>
+
+        </section>
+
+        <div class="descricao">
+            <span>Anos</span>
+            <span>Mesês</span>
+            <span>Dias</span>
+
+
+        </div>
+
+        <section id="p2">
+
+            <div id="horas">01</div>
+            <div id="minutos">01</div>
+            <div id="segundos">01</div>
+
+        </section>
+        
+
+         <div class="descricao">Tempo de hoje</div>
+
+         <div id="anima"></div>
+
+    </section>
+
+    
+
+
+  
+    
+</body>
+</html>
